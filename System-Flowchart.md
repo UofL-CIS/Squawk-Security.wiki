@@ -1,0 +1,1 @@
+![Diagram depicting the flowchart of the IDPS system.](https://i.imgur.com/uhXxqg9.png)
