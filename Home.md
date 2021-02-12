@@ -1,1 +1,1 @@
-Welcome to the Squawk-Security wiki!
+Welcome to the Squawk-Security IDPS wiki!
